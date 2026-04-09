@@ -1,0 +1,25 @@
+# Log files
+*.log
+*.log.*
+
+# Card traces (sensitive data)
+traces*.txt
+
+# Temporary files
+card-analysis-*.log
+validation-monitor.log
+.card-states/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# JAR files (binary, extract from official MSI)
+*.jar
+oura-smartcard.jar
+
+Program Files/*
+
+SetupSmartCardPlugin.msi
+
